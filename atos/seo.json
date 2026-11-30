@@ -4,20 +4,28 @@
     "/": {
       "faq": [
         {
-          "pregunta": "¿Qué es AT OS?",
-          "respuesta": "AT OS es la plataforma de operación de Altotráfico, que funciona como sistema de seguimiento de leads."
+          "pregunta": "¿Qué es Alto Tráfico (Altotráfico)?",
+          "respuesta": "Es un aliado de tecnología, IA y crecimiento que diseña, implementa y opera soluciones para captar oportunidades, automatizar procesos y construir el software que tu negocio necesita."
         },
         {
-          "pregunta": "¿Cómo inicio sesión en AT OS?",
-          "respuesta": "Puedes iniciar sesión con tu email y contraseña, o hacerlo con la opción «Continuar con Google»."
+          "pregunta": "¿Dónde está Altotráfico y a quién atiende?",
+          "respuesta": "Tiene su hub en Medellín, Colombia, y atiende empresas de Colombia y Estados Unidos, en español e inglés."
         },
         {
-          "pregunta": "¿Qué hago si olvidé mi contraseña de AT OS?",
-          "respuesta": "En la pantalla de acceso usa el enlace «¿Olvidaste tu contraseña?» para recuperar el acceso a tu cuenta."
+          "pregunta": "¿Tengo que contratar todas las unidades?",
+          "respuesta": "No. Puedes contratar una unidad o integrar varias en una misma solución, con alcance y responsables claros."
+        },
+        {
+          "pregunta": "¿Cómo empieza el trabajo con Altotráfico?",
+          "respuesta": "Con una primera conversación para conocer tu negocio. Cuando dimensionar la solución requiere más trabajo, se propone un diagnóstico con alcance y precio propios."
+        },
+        {
+          "pregunta": "¿Las cuentas y licencias quedan a nombre de mi empresa?",
+          "respuesta": "Sí. Las cuentas y licencias quedan a tu nombre, con documentación y continuidad sin dependencia artificial."
         }
       ],
-      "titulo": "AT OS: iniciar sesión en la plataforma | Altotráfico",
-      "descripcion": "Inicia sesión en AT OS, la plataforma de operación de Altotráfico y su sistema de seguimiento de leads. Entra con tu email y contraseña o con Google."
+      "titulo": "Alto Tráfico: crecimiento, IA y software | Altotráfico",
+      "descripcion": "Alto Tráfico diseña, implementa y opera soluciones de crecimiento, automatización con IA y software para empresas de Colombia y EE. UU."
     },
     "/servicios": {},
     "/contacto": {},
