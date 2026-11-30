@@ -306,6 +306,32 @@
           "respuesta": "Con Google Analytics para analizar tráfico, comportamiento de usuarios y conversiones, y con las métricas de redes sociales para evaluar alcance, interacciones y crecimiento."
         }
       ]
+    },
+    "/blog/que-son-conversiones-googleads-facebookads": {
+      "titulo": "Conversiones Google Ads y Facebook Ads | Altotráfico",
+      "descripcion": "Qué son las conversiones en Google Ads y Facebook Ads, qué acciones cuentan como conversión y por qué medirlas, con un ejemplo práctico.",
+      "faq": [
+        {
+          "pregunta": "¿Qué son las conversiones en Google Ads?",
+          "respuesta": "Según Google, son una acción que se registra cuando alguien interactúa con tu anuncio o ficha de producto y luego realiza una acción valiosa para tu empresa, como una llamada desde un celular o una compra en línea."
+        },
+        {
+          "pregunta": "¿Qué acciones pueden contar como conversión?",
+          "respuesta": "Cualquier acción que la empresa considere importante: suscribirse a una lista de correo, realizar una compra, acceder a una página determinada del sitio o cotizar un producto o servicio."
+        },
+        {
+          "pregunta": "¿Por qué es importante medir las conversiones?",
+          "respuesta": "Medirlas permite conocer la tasa de conversión de tu página web y monitorear las campañas. A más conversiones, en teoría deberías ver más ventas, cotizaciones, visitas, descargas o el objetivo que busques."
+        },
+        {
+          "pregunta": "¿Las conversiones existen también en Facebook Ads?",
+          "respuesta": "Sí. Las conversiones o acciones deseadas son una métrica que encontrarás en todas las plataformas publicitarias, porque se usan para monitorear las campañas desde todos los aspectos."
+        },
+        {
+          "pregunta": "¿Cómo se ve una conversión en un caso real?",
+          "respuesta": "En el ejemplo de Aguadepanelitas SAS, que invierte $1.000 USD al mes en Ads, la conversión fue un formulario de cotización: en un mes logró 200 contactos que representaron $100.000 USD en ventas."
+        }
+      ]
     }
   }
 }
