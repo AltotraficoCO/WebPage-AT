@@ -4,28 +4,20 @@
     "/": {
       "faq": [
         {
-          "pregunta": "¿Dónde está Altotráfico y a qué países atiende?",
-          "respuesta": "Altotráfico tiene su hub en Medellín, Colombia, y atiende empresas en Colombia y Estados Unidos, en español e inglés."
+          "pregunta": "¿Qué es AT OS?",
+          "respuesta": "AT OS es la plataforma de operación de Altotráfico, que funciona como sistema de seguimiento de leads."
         },
         {
-          "pregunta": "¿Qué incluye el servicio de automatización con IA?",
-          "respuesta": "La unidad AI & Automation trabaja procesos, agentes e integraciones diseñados para trabajar junto con tu equipo."
+          "pregunta": "¿Cómo inicio sesión en AT OS?",
+          "respuesta": "Puedes iniciar sesión con tu email y contraseña, o hacerlo con la opción «Continuar con Google»."
         },
         {
-          "pregunta": "¿Puedo contratar solo una unidad?",
-          "respuesta": "Sí. Puedes contratar una unidad o integrar varias en una misma solución, con alcance y responsables claros."
-        },
-        {
-          "pregunta": "¿Cómo empieza un proyecto?",
-          "respuesta": "Con una primera conversación para conocer tu negocio. Si dimensionar la solución requiere más trabajo, se propone un diagnóstico con alcance y precio propios."
-        },
-        {
-          "pregunta": "¿Mi empresa mantiene el control de las herramientas?",
-          "respuesta": "Sí. Las cuentas y licencias quedan a nombre de tu empresa, con documentación y continuidad sin dependencia artificial."
+          "pregunta": "¿Qué hago si olvidé mi contraseña de AT OS?",
+          "respuesta": "En la pantalla de acceso usa el enlace «¿Olvidaste tu contraseña?» para recuperar el acceso a tu cuenta."
         }
       ],
-      "titulo": "Automatización con IA y software en Medellín | Altotráfico",
-      "descripcion": "Automatización con IA, crecimiento y software para empresas en Colombia y Estados Unidos. Hub en Medellín. Conversemos sobre tu empresa."
+      "titulo": "AT OS: iniciar sesión en la plataforma | Altotráfico",
+      "descripcion": "Inicia sesión en AT OS, la plataforma de operación de Altotráfico y su sistema de seguimiento de leads. Entra con tu email y contraseña o con Google."
     },
     "/servicios": {},
     "/contacto": {},
