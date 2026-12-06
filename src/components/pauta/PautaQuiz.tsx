@@ -81,6 +81,13 @@ export default function PautaQuiz() {
       const err = await res.json().catch(() => ({ error: "Error al generar diagnóstico" }));
       throw new Error(err.error || "Error al generar diagnóstico");
     }
+    try {
+      const w = window as unknown as { gtag?: (...args: unknown[]) => void; dataLayer?: unknown[] };
+      (w.dataLayer = w.dataLayer || []).push({ event: "diagnostico_completo" });
+      w.gtag?.("event", "conversion", { send_to: "AW-11487072110/M1DDCN-XiJAcEO6eu-Uq" });
+    } catch {
+      // La medición nunca debe romper el diagnóstico
+    }
     return res.json() as Promise<DiagnosisResult>;
   }, []);
 
