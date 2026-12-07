@@ -4,28 +4,28 @@
     "/": {
       "faq": [
         {
-          "pregunta": "¿Qué es Alto Tráfico (Altotráfico)?",
-          "respuesta": "Es un aliado de tecnología, IA y crecimiento que diseña, implementa y opera soluciones para captar oportunidades, automatizar procesos y construir el software que tu negocio necesita."
+          "pregunta": "¿Qué hace Altotráfico?",
+          "respuesta": "Altotráfico diseña, implementa y opera soluciones para captar oportunidades, automatizar procesos y construir el software que tu negocio necesita."
         },
         {
-          "pregunta": "¿Dónde está Altotráfico y a quién atiende?",
-          "respuesta": "Tiene su hub en Medellín, Colombia, y atiende empresas de Colombia y Estados Unidos, en español e inglés."
+          "pregunta": "¿Qué servicios ofrece Altotráfico?",
+          "respuesta": "Altotráfico trabaja en tres unidades. Growth Operations cubre pauta, SEO, conversión y CRM. AI & Automation cubre procesos, agentes e integraciones. Technology & Development cubre aplicaciones, plataformas y dirección tecnológica. Puedes contratar una unidad o integrar varias en una misma solución."
         },
         {
-          "pregunta": "¿Tengo que contratar todas las unidades?",
-          "respuesta": "No. Puedes contratar una unidad o integrar varias en una misma solución, con alcance y responsables claros."
+          "pregunta": "¿Dónde está Altotráfico y a qué países atiende?",
+          "respuesta": "Altotráfico tiene su hub en Medellín, Colombia. Atiende empresas en Colombia y Estados Unidos, en español e inglés."
         },
         {
-          "pregunta": "¿Cómo empieza el trabajo con Altotráfico?",
-          "respuesta": "Con una primera conversación para conocer tu negocio. Cuando dimensionar la solución requiere más trabajo, se propone un diagnóstico con alcance y precio propios."
+          "pregunta": "¿Cómo empieza un proyecto con Altotráfico?",
+          "respuesta": "Empieza con una primera conversación para conocer tu negocio. Si dimensionar la solución requiere más trabajo, se propone un diagnóstico con alcance y precio propios. Después se construye por etapas, con entregables y criterios de aceptación."
         },
         {
-          "pregunta": "¿Las cuentas y licencias quedan a nombre de mi empresa?",
-          "respuesta": "Sí. Las cuentas y licencias quedan a tu nombre, con documentación y continuidad sin dependencia artificial."
+          "pregunta": "¿Mi empresa mantiene el control de lo que se implementa?",
+          "respuesta": "Sí. Las cuentas y licencias quedan a nombre de tu empresa, con documentación y continuidad sin dependencia artificial."
         }
       ],
-      "titulo": "Alto Tráfico: crecimiento, IA y software | Altotráfico",
-      "descripcion": "Alto Tráfico diseña, implementa y opera soluciones de crecimiento, automatización con IA y software para empresas de Colombia y EE. UU."
+      "titulo": "Altotráfico: crecimiento, automatización con IA y software",
+      "descripcion": "Altotráfico diseña, implementa y opera soluciones de crecimiento, automatización con IA y software. Hub en Medellín; atendemos Colombia y Estados Unidos."
     },
     "/servicios": {},
     "/contacto": {
