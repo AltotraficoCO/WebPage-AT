@@ -365,6 +365,32 @@
           "respuesta": "En el ejemplo de Aguadepanelitas SAS, que invierte $1.000 USD al mes en Ads, la conversión fue un formulario de cotización: en un mes logró 200 contactos que representaron $100.000 USD en ventas."
         }
       ]
+    },
+    "/blog/que-hace-hubspot-empresa": {
+      "titulo": "Qué hace HubSpot por tu empresa: funciones | Altotráfico",
+      "descripcion": "Descubre qué hace HubSpot por tu empresa: automatización, segmentación, registro de contactos, colaboración entre áreas y metodología inbound.",
+      "faq": [
+        {
+          "pregunta": "¿HubSpot es solo un CRM?",
+          "respuesta": "Está catalogado como un CRM para el manejo y la administración de clientes, pero va más allá: automatiza el manejo de datos, segmenta la base de datos, registra contactos y facilita la colaboración entre áreas."
+        },
+        {
+          "pregunta": "¿Para qué tamaño de empresa sirve HubSpot?",
+          "respuesta": "Sirve tanto a empresas pequeñas en proceso de consolidación y crecimiento como a grandes empresas con presencia nacional e internacional."
+        },
+        {
+          "pregunta": "¿Qué automatiza HubSpot?",
+          "respuesta": "Automatiza tareas mecánicas como la carga, manipulación y edición de datos, e integra automáticamente los leads que ingresan al CRM para ponerlos a disposición de todos los departamentos."
+        },
+        {
+          "pregunta": "¿Cómo ayuda HubSpot a los equipos de marketing y ventas?",
+          "respuesta": "Marketing puede enviar prospectos mejor calificados a ventas, así los representantes dedican más tiempo a vender y menos a evaluar leads o procesar datos."
+        },
+        {
+          "pregunta": "¿Qué es la metodología inbound y qué relación tiene con HubSpot?",
+          "respuesta": "Es una metodología para integrar marketing y ventas y atraer más clientes; HubSpot es uno de sus referentes en América Latina y básicamente la inventó."
+        }
+      ]
     }
   }
 }
