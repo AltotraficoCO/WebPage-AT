@@ -185,28 +185,28 @@
       ]
     },
     "/blog/google-ads-que-es": {
-      "titulo": "Publicidad AdWords: qué es Google Ads | Altotráfico",
-      "descripcion": "Publicidad AdWords, hoy Google Ads: qué es, cómo funciona con palabras clave, anuncios de texto, gráficos y vídeo, y cómo medir ventas con Analytics.",
+      "titulo": "Anuncio Google AdWords: qué es Google Ads | Altotráfico",
+      "descripcion": "Anuncio en Google AdWords, hoy Google Ads: cómo se activa con palabras clave, formatos de texto, gráficos y vídeo, y cómo medir ventas con Analytics.",
       "faq": [
         {
-          "pregunta": "¿Qué es Google AdWords?",
-          "respuesta": "Google Ads, antes conocido como Google AdWords, es la herramienta de publicidad online de Google. Permite publicar anuncios de texto, gráficos, de vídeo y más, para ser visible ante más usuarios que buscan en Google."
+          "pregunta": "¿Google AdWords y Google Ads son lo mismo?",
+          "respuesta": "Sí. Google Ads es el nombre actual de la herramienta de publicidad online de Google, antes conocida como Google AdWords."
         },
         {
-          "pregunta": "¿Dónde aparecen los anuncios de Google Ads?",
-          "respuesta": "En la Red de Búsqueda de Google pueden mostrarse en los primeros resultados y, en ocasiones, al pie de la primera página de resultados, bajo la etiqueta «Anuncio»."
+          "pregunta": "¿Dónde aparece un anuncio de Google AdWords?",
+          "respuesta": "En la Red de Búsqueda, los anuncios pueden mostrarse en los primeros resultados del buscador y, en ocasiones, al pie de la primera página de resultados. Siempre llevan la etiqueta «Anuncio»."
         },
         {
-          "pregunta": "¿Cómo se activan los anuncios?",
-          "respuesta": "Debes elegir las palabras clave que los activan. Cuando un usuario escribe en el buscador la palabra que elegiste, le aparece tu anuncio."
+          "pregunta": "¿Cómo se activa un anuncio en Google Ads?",
+          "respuesta": "Primero eliges las palabras clave que activarán tus anuncios. Cuando un usuario introduce en el buscador una de esas palabras, le aparece tu anuncio."
         },
         {
-          "pregunta": "¿Puedo mostrar mis anuncios solo en ciertas zonas?",
-          "respuesta": "Sí. Puedes llegar a clientes potenciales cerca de tu empresa o publicar tus anuncios en las regiones o países que elijas."
+          "pregunta": "¿Qué tipos de anuncios permite Google Ads?",
+          "respuesta": "Google Ads permite anuncios de texto, anuncios gráficos y anuncios de vídeo, entre otras posibilidades."
         },
         {
-          "pregunta": "¿Cómo sé si la publicidad se convierte en clientes?",
-          "respuesta": "Con la integración de Google Ads y Google Analytics puedes crear un funnel de ventas para ver cuántas visitas se convirtieron en clientes y mejorar tus próximas campañas."
+          "pregunta": "¿Cómo sé si mis anuncios generan ventas?",
+          "respuesta": "Al integrar Google Ads con Google Analytics puedes crear un funnel de ventas y medir cuántas visitas se convirtieron en clientes. Ese seguimiento sirve para mejorar las próximas campañas."
         }
       ]
     },
