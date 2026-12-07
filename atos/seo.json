@@ -28,7 +28,32 @@
       "descripcion": "Alto Tráfico diseña, implementa y opera soluciones de crecimiento, automatización con IA y software para empresas de Colombia y EE. UU."
     },
     "/servicios": {},
-    "/contacto": {},
+    "/contacto": {
+      "titulo": "Contacto: consultoría de IA y automatización | Altotráfico",
+      "descripcion": "Contacta a Altotráfico: cuéntanos qué quieres mejorar, automatizar o construir. Atendemos Colombia y Estados Unidos en español e inglés.",
+      "faq": [
+        {
+          "pregunta": "¿Cómo puedo contactar a Altotráfico?",
+          "respuesta": "Puedes escribir a atencion@altotrafico.co o usar el formulario de esta página, que prepara un correo en tu aplicación de email con tu nombre, empresa, área de interés y lo que necesitas resolver."
+        },
+        {
+          "pregunta": "¿Dónde está Altotráfico y a qué países atiende?",
+          "respuesta": "Altotráfico tiene su hub en Medellín, Colombia, y atiende empresas en Colombia y Estados Unidos."
+        },
+        {
+          "pregunta": "¿En qué idiomas atiende Altotráfico?",
+          "respuesta": "Atendemos en español e inglés."
+        },
+        {
+          "pregunta": "¿Sobre qué áreas puedo consultar?",
+          "respuesta": "Puedes consultar sobre Growth Operations, AI & Automation o Technology & Development. Si necesitas varias o aún no lo tienes claro, elige «Varias unidades / por definir»."
+        },
+        {
+          "pregunta": "¿El formulario envía mis datos automáticamente?",
+          "respuesta": "No. El formulario prepara un correo en tu aplicación de email; no envía ni almacena tus datos automáticamente. Debes enviarlo tú desde tu correo."
+        }
+      ]
+    },
     "/blog": {
       "titulo": "Altotráfico blog: IA, SEO y Google Ads | Altotráfico",
       "descripcion": "Blog de Altotráfico: artículos sobre IA, automatización, SEO y AEO, Google Ads, Facebook Ads, HubSpot y WordPress para hacer crecer tu empresa.",
