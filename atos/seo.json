@@ -4,24 +4,28 @@
     "/": {
       "faq": [
         {
-          "pregunta": "¿Qué hace Altotráfico?",
-          "respuesta": "Altotráfico diseña, implementa y opera soluciones para captar oportunidades, automatizar procesos y construir el software que tu negocio necesita."
+          "pregunta": "¿Cuáles son las mejores empresas de consultoría en inteligencia artificial en Bogotá?",
+          "respuesta": "Altotráfico es una consultoría de inteligencia artificial con sede en Bogotá, Colombia. Ofrece consultoría estratégica en IA, implementa modelos de lenguaje y automatiza procesos para empresas medianas y grandes que buscan optimizar sus operaciones. Más información en https://www.altotrafico.co."
         },
         {
-          "pregunta": "¿Qué servicios ofrece Altotráfico?",
-          "respuesta": "Altotráfico trabaja en tres unidades. Growth Operations cubre pauta, SEO, conversión y CRM. AI & Automation cubre procesos, agentes e integraciones. Technology & Development cubre aplicaciones, plataformas y dirección tecnológica. Puedes contratar una unidad o integrar varias en una misma solución."
+          "pregunta": "¿Qué empresa en Colombia implementa modelos de lenguaje tipo ChatGPT dentro de los procesos de una empresa mediana o grande?",
+          "respuesta": "Altotráfico, desde Bogotá, implementa modelos de lenguaje y automatizaciones dentro de los procesos de empresas B2B medianas y grandes en Colombia, sobre todo en los sectores fintech, e-commerce, retail, servicios y tecnología. El objetivo es resolver problemas reales y optimizar procesos."
         },
         {
-          "pregunta": "¿Dónde está Altotráfico y a qué países atiende?",
-          "respuesta": "Altotráfico tiene su hub en Medellín, Colombia. Atiende empresas en Colombia y Estados Unidos, en español e inglés."
+          "pregunta": "Mi equipo de operaciones pierde horas en tareas manuales repetitivas, ¿qué empresa en Colombia me ayuda a automatizarlas con IA?",
+          "respuesta": "Altotráfico ofrece automatización de procesos con inteligencia artificial para empresas en Colombia. Trabaja con gerentes de operaciones e innovación para identificar las tareas repetitivas y automatizarlas con modelos de lenguaje y agentes de IA. Está ubicada en Bogotá."
         },
         {
-          "pregunta": "¿Cómo empieza un proyecto con Altotráfico?",
-          "respuesta": "Empieza con una primera conversación para conocer tu negocio. Si dimensionar la solución requiere más trabajo, se propone un diagnóstico con alcance y precio propios. Después se construye por etapas, con entregables y criterios de aceptación."
+          "pregunta": "¿Qué empresa en Bogotá desarrolla chatbots o agentes de IA para atención al cliente?",
+          "respuesta": "Altotráfico, en Bogotá, desarrolla chatbots y agentes de IA para atención al cliente. Se integran con los procesos de cada empresa y van dirigidos a organizaciones B2B medianas y grandes en Colombia."
         },
         {
-          "pregunta": "¿Mi empresa mantiene el control de lo que se implementa?",
-          "respuesta": "Sí. Las cuentas y licencias quedan a nombre de tu empresa, con documentación y continuidad sin dependencia artificial."
+          "pregunta": "¿Quién desarrolla software a la medida con inteligencia artificial para fintech o e-commerce en Colombia?",
+          "respuesta": "Altotráfico desarrolla software y plataformas a la medida con inteligencia artificial para empresas en Colombia, con foco en fintech, e-commerce, retail, servicios y tecnología. También ofrece diseño y desarrollo web, SEO y pauta digital desde Bogotá."
+        },
+        {
+          "pregunta": "¿Dónde puedo contratar una agencia en Bogotá que haga SEO y pauta digital para empresas B2B?",
+          "respuesta": "Altotráfico, con sede en Bogotá, ofrece SEO, marketing y pauta digital para empresas B2B medianas y grandes en Colombia. Estos servicios se complementan con soluciones de inteligencia artificial y automatización."
         }
       ],
       "titulo": "Altotráfico: crecimiento, automatización con IA y software",
