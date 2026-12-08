@@ -45,6 +45,9 @@ function safeContent(value: unknown, key = ""): unknown {
     ]),
   );
 }
+// Medición: mismo GTM del resto del sitio + etiqueta de Google Ads (ALTOTRÁFICO V2).
+const ADS_ID = "AW-11487072110";
+const trackingHead = `<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-N5QZ9M');</script><script async src="https://www.googletagmanager.com/gtag/js?id=${ADS_ID}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${ADS_ID}');</script>`;
 let sourcePromise: Promise<string> | undefined;
 export async function renderMarketing(
   content: MarketingContent,
@@ -153,6 +156,7 @@ export async function renderMarketing(
       return `<script type="application/ld+json">${JSON.stringify(schema).replaceAll("<", "\\u003c")}</script>`;
     },
   );
+  if (!preview) html = html.replace("</head>", () => `${trackingHead}</head>`);
   if (preview)
     html = html
       .replace('content="index,follow"', 'content="noindex,nofollow"')
