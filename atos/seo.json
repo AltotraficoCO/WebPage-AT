@@ -188,28 +188,28 @@
       ]
     },
     "/blog/costo-campana-google-ads": {
-      "titulo": "Cuánto invertir en Google Ads y cómo se cobra | Altotráfico",
-      "descripcion": "¿Cuánto invertir en Google Ads? Te explicamos cómo funcionan las pujas, el presupuesto diario y el cobro mensual, con ejemplos en USD para empezar.",
+      "titulo": "Cuánto cuesta una campaña en Google Ads | Altotráfico",
+      "descripcion": "Cuánto cuesta una campaña en Google Ads: cómo funcionan las pujas, el CPC y el presupuesto diario, con ejemplos en USD para calcular tu inversión mensual.",
       "faq": [
         {
           "pregunta": "¿Hay un monto mínimo para invertir en Google Ads?",
-          "respuesta": "No. No hay un monto mínimo de inversión definido: se establece un presupuesto diario promedio por campaña y se puede modificar en cualquier momento."
+          "respuesta": "No. En Google Ads no hay un monto mínimo de inversión definido. Se establece un presupuesto diario promedio, que puedes modificar en cualquier momento, y se elige cómo se distribuye en las campañas activas."
         },
         {
           "pregunta": "¿Cuándo se paga en Google Ads?",
-          "respuesta": "A diferencia de la publicidad convencional, en Google Ads solo se paga cuando el usuario hace clic en tu anuncio."
+          "respuesta": "Solo se paga cuando el usuario hace clic en tu anuncio. Esa es la diferencia con la publicidad convencional."
         },
         {
-          "pregunta": "¿Cuánto me puede cobrar Google en un mes?",
-          "respuesta": "No recibirás cobros mayores al presupuesto diario multiplicado por el promedio de días del mes (aproximadamente 30,4). Por ejemplo, con 10 USD por día el máximo estimado es 304 USD."
+          "pregunta": "¿Cuánto cobra Google al mes si mi presupuesto diario es de 10 USD?",
+          "respuesta": "Como máximo, unos 304 USD por esa campaña. Es el resultado de multiplicar 10 USD por 30,4, el promedio de días de un mes. En un período de facturación no se cobra más que ese valor."
         },
         {
           "pregunta": "¿Qué es el CPC máximo?",
-          "respuesta": "Es el precio máximo que estás dispuesto a pagar por clic. Si fijas 1 USD, eso es lo máximo que pagarás por clic (salvo algunos casos con ofertas automáticas), y el costo real puede ser inferior."
+          "respuesta": "Es el precio máximo que estás dispuesto a pagar por clic. Por ejemplo, con un CPC máximo de 1 USD, lo máximo que pagarás por clic es 1 USD, salvo algunos casos con ofertas automáticas. El costo real de cada clic puede ser inferior a la oferta máxima."
         },
         {
           "pregunta": "¿Es mejor la puja manual o la automática?",
-          "respuesta": "La manual da más control sobre las pujas y la inversión por palabra clave, pero exige ajustes continuos. Con la automática, el algoritmo de Google hace parte de los ajustes, siempre con un límite definido."
+          "respuesta": "La puja manual da más control sobre las pujas y la inversión por palabra clave, pero exige ajustes continuos para mantener la campaña optimizada. Con la puja automática, el algoritmo de Google hace parte de los ajustes, siempre con un límite definido."
         }
       ]
     },
