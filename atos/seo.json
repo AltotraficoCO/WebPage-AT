@@ -31,7 +31,32 @@
       "titulo": "Altotráfico: crecimiento, automatización con IA y software",
       "descripcion": "Altotráfico diseña, implementa y opera soluciones de crecimiento, automatización con IA y software. Hub en Medellín; atendemos Colombia y Estados Unidos."
     },
-    "/servicios": {},
+    "/servicios": {
+      "titulo": "Altotráfico | Servicios de IA, integraciones y",
+      "descripcion": "Servicios de Altotráfico: IA aplicada, integraciones y arquitectura, performance y automatización, consultoría estratégica y AT Assistant para tu empresa.",
+      "faq": [
+        {
+          "pregunta": "¿Qué servicios ofrece Altotráfico?",
+          "respuesta": "Altotráfico ofrece IA aplicada, integraciones y arquitectura, performance y automatización, consultoría estratégica y AT Assistant, su asistente virtual corporativo."
+        },
+        {
+          "pregunta": "¿Qué es AT Assistant?",
+          "respuesta": "Es el producto insignia de Altotráfico: un asistente virtual corporativo entrenado exclusivamente con el conocimiento de tu empresa para dar soporte 24/7 a clientes y empleados, con chatbots conversacionales, base de conocimiento, soporte multicanal y análisis de sentimiento."
+        },
+        {
+          "pregunta": "¿Altotráfico puede conectar mis herramientas actuales como CRM o ERP?",
+          "respuesta": "Sí. El servicio de Integraciones & Arquitectura construye puentes entre tus herramientas actuales (CRM, ERP, bases de datos) mediante desarrollo de APIs, middleware inteligente, data warehousing y seguridad de datos."
+        },
+        {
+          "pregunta": "¿Qué incluye la consultoría estratégica de IA?",
+          "respuesta": "Acompañamiento a la dirección en decisiones tecnológicas y una hoja de ruta para adoptar IA a escala corporativa: roadmap digital, gestión del cambio, capacitación ejecutiva y evaluación de ROI."
+        },
+        {
+          "pregunta": "¿Cómo ayuda la automatización a mi equipo?",
+          "respuesta": "Altotráfico diseña flujos de trabajo autónomos que eliminan la redundancia operativa, con RPA, optimización de workflows, dashboards en tiempo real y auditoría de procesos, para que tu equipo se enfoque en tareas de alto valor."
+        }
+      ]
+    },
     "/contacto": {
       "titulo": "Contacto: consultoría de IA y automatización | Altotráfico",
       "descripcion": "Contacta a Altotráfico: cuéntanos qué quieres mejorar, automatizar o construir. Atendemos Colombia y Estados Unidos en español e inglés.",
