@@ -84,28 +84,28 @@
       ]
     },
     "/blog": {
-      "titulo": "Altotráfico blog: IA, SEO y Google Ads | Altotráfico",
-      "descripcion": "Blog de Altotráfico: artículos sobre IA, automatización, SEO y AEO, Google Ads, Facebook Ads, HubSpot y WordPress para hacer crecer tu empresa.",
+      "titulo": "Altotráfico blog: IA, SEO y automatización | Altotráfico",
+      "descripcion": "Blog de Altotráfico: artículos sobre IA, automatización, AEO, Google Ads y HubSpot para empresas que buscan crecer en la transformación digital.",
       "faq": [
         {
-          "pregunta": "¿Sobre qué temas escribe el blog de Altotráfico?",
-          "respuesta": "Sobre IA, automatización y transformación digital: el futuro de las agencias con IA, Answer Engine Optimization (AEO), videos de IA, Google Ads, Facebook Ads, HubSpot, customer journey map y desarrollo web con WordPress."
+          "pregunta": "¿De qué temas trata el blog de Altotráfico?",
+          "respuesta": "Publica artículos sobre inteligencia artificial, automatización, SEO y AEO, Google Ads, Facebook Ads, HubSpot, WordPress y transformación digital para empresas."
+        },
+        {
+          "pregunta": "¿Cuál es el artículo más reciente del blog?",
+          "respuesta": "«El futuro de las agencias con IA», publicado el 24 de diciembre de 2025, una reflexión sobre cómo la inteligencia artificial en publicidad digital pasó de promesa a motor real de resultados."
+        },
+        {
+          "pregunta": "¿Qué es el AEO (Answer Engine Optimization)?",
+          "respuesta": "Es la evolución del SEO: ya no basta con llenar un texto de palabras clave; responder preguntas, apoyándose en IA, es la nueva clave para posicionar."
+        },
+        {
+          "pregunta": "¿Quiénes escriben en el blog de Altotráfico?",
+          "respuesta": "Los artículos los firman Pedro Soto, Victor Sandoval, Juan Simón Fernández Delgado y el Equipo Altotráfico."
         },
         {
           "pregunta": "¿Qué es la Red de Display de Google?",
-          "respuesta": "La Red de Display de Google incluye una colección de sitios web de Google (como Google Finance, Gmail, Blogger y YouTube) y sitios asociados."
-        },
-        {
-          "pregunta": "¿En qué consiste el Remarketing en Google Ads?",
-          "respuesta": "El Remarketing, en pocas palabras, consiste en tratar de captar a un cliente potencial por segunda, tercera, cuarta vez."
-        },
-        {
-          "pregunta": "¿Qué es la Publicidad OHI de Altotráfico?",
-          "respuesta": "La Publicidad OHI es acercarse a tus usuarios, entender su necesidad: una publicidad más humana y menos invasiva."
-        },
-        {
-          "pregunta": "¿Qué es Answer Engine Optimization (AEO)?",
-          "respuesta": "Es la evolución del SEO: responder preguntas (con IA) es la nueva clave para posicionar, porque ya no basta con llenar un texto de palabras clave y esperar que Google haga su magia."
+          "respuesta": "Es una colección de sitios web de Google, como Google Finance, Gmail, Blogger y YouTube, y de sitios asociados donde pueden mostrarse anuncios."
         }
       ]
     },
