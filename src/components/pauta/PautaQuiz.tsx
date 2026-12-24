@@ -4,6 +4,7 @@ import { useState, useCallback, useRef, useEffect, lazy, Suspense } from "react"
 import { motion } from "framer-motion";
 import { quizSteps, terminalLogs, getArchetype, getProcessingLogs, type DiagnosisResult, type ScrapeResult } from "./quizData";
 import QuizStepComponent from "./QuizStep";
+import { leerOrigen } from "@/lib/origen";
 
 // Lazy load heavy components — only needed when quiz reaches those phases
 const ProcessingAnimation = lazy(() => import("./ProcessingAnimation"));
@@ -43,10 +44,10 @@ export default function PautaQuiz() {
   }, [logs]);
 
   const fetchDiagnosis = useCallback(async (allAnswers: Record<string, string>, totalScore: number) => {
-    const params = new URLSearchParams(window.location.search);
+    const origen = leerOrigen();
     const utm: Record<string, string> = {};
     for (const key of ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content"]) {
-      const val = params.get(key);
+      const val = origen[key];
       if (val) utm[key] = val;
     }
 
@@ -134,12 +135,12 @@ export default function PautaQuiz() {
     addLog("Profile registered.");
 
     // Send early lead webhook — capture contact even if user abandons quiz
-    const params = new URLSearchParams(window.location.search);
     const nameParts = (data.name || "").trim().split(/\s+/);
     fetch("/api/leads", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
+        ...leerOrigen(),
         first_name: nameParts[0] || "",
         last_name: nameParts.slice(1).join(" ") || "",
         email: data.email || "",
@@ -149,9 +150,6 @@ export default function PautaQuiz() {
         fuente: "ia-para-empresas",
         estado: "inicio_quiz",
         website: data.website || "",
-        utm_source: params.get("utm_source") || "",
-        utm_medium: params.get("utm_medium") || "",
-        utm_campaign: params.get("utm_campaign") || "",
       }),
     })
       .then((res) => res.json())
