@@ -23,7 +23,7 @@ export async function POST(request: Request) {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         ...body,
-        source: "ia-para-empresas",
+        source: body?.fuente === "contacto" ? "contacto" : "ia-para-empresas",
         timestamp: new Date().toISOString(),
       }),
     });

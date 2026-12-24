@@ -199,6 +199,8 @@ export default function QuizStepComponent({
                       type={field.type}
                       placeholder={field.placeholder}
                       required={isRequired}
+                      pattern={field.pattern}
+                      title={field.title}
                       disabled={isDisabled}
                       defaultValue={formData[field.name] || ""}
                       className={`form-input w-full text-primary bg-white border-2 border-gray-200 rounded-xl px-4 py-2.5 text-sm font-medium focus:border-primary focus:ring-2 focus:ring-primary/10 transition-all placeholder:text-gray-400 ${isDisabled ? "opacity-40 cursor-not-allowed bg-gray-50" : ""}`}
@@ -231,6 +233,9 @@ export default function QuizStepComponent({
                 Continuar
                 <span className="material-icons text-lg group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
               </button>
+              <p className="mt-3 text-xs text-gray-500">
+                Al continuar autorizas a Altotráfico a contactarte por WhatsApp y correo sobre este diagnóstico.
+              </p>
             </motion.div>
           </form>
         ) : (
