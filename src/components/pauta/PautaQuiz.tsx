@@ -143,6 +143,7 @@ export default function PautaQuiz() {
         first_name: nameParts[0] || "",
         last_name: nameParts.slice(1).join(" ") || "",
         email: data.email || "",
+        phone: data.phone || "",
         empresa: data.company || "",
         cargo: data.role || "",
         fuente: "ia-para-empresas",

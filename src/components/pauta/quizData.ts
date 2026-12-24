@@ -14,7 +14,7 @@ export interface QuizStep {
   subtitle: string;
   type: "form" | "select";
   options?: QuizOption[];
-  fields?: { name: string; label: string; type: string; placeholder: string; required: boolean }[];
+  fields?: { name: string; label: string; type: string; placeholder: string; required: boolean; pattern?: string; title?: string }[];
 }
 
 export interface Archetype {
@@ -134,6 +134,7 @@ export const quizSteps: QuizStep[] = [
     fields: [
       { name: "name", label: "Nombre completo", type: "text", placeholder: "Tu nombre", required: true },
       { name: "email", label: "Email corporativo", type: "email", placeholder: "nombre@empresa.com", required: true },
+      { name: "phone", label: "WhatsApp", type: "tel", placeholder: "+57 300 123 4567", required: true, pattern: "(\\+[0-9 ]{9,20}|3[0-9 ]{9,13})", title: "Escribe tu WhatsApp con indicativo de país, por ejemplo +57 300 123 4567" },
       { name: "company", label: "Empresa", type: "text", placeholder: "Nombre de tu empresa", required: true },
       { name: "role", label: "Cargo", type: "text", placeholder: "Tu cargo actual", required: true },
       { name: "website", label: "Sitio web", type: "url", placeholder: "https://tuempresa.com", required: true },
