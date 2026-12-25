@@ -24,7 +24,15 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
-  outputFileTracingIncludes: { "/api/marketing/**": ["./public/site/**/*"], "/api/admin/marketing/preview": ["./public/site/**/*"] },
+  outputFileTracingIncludes: {
+    "/api/marketing/**": ["./public/site/**/*"],
+    "/api/admin/marketing/preview": ["./public/site/**/*"],
+    // Artículos del blog que llegan como archivo (src/lib/blog-files.ts).
+    "/blog": ["./src/content/blog/**/*"],
+    "/blog/[slug]": ["./src/content/blog/**/*"],
+    "/api/site-map": ["./src/content/blog/**/*"],
+    "/api/admin/blog": ["./src/content/blog/**/*"],
+  },
   poweredByHeader: false,
   skipTrailingSlashRedirect: true,
   async rewrites() {

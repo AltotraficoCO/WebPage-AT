@@ -178,6 +178,14 @@ require.extensions[".ts"] = (mod, filename) =>
   assert.equal((await fetchBlogPosts()).total, 2);
   assert.equal((await fetchBlogPostBySlug("articulo-dos")).name, "Dos");
   assert.equal(await fetchBlogPostBySlug("missing"), null);
+  // Artículos que llegan como archivo (src/content/blog).
+  const { filePosts } = require("../src/lib/blog-files.ts");
+  const folder = fs.mkdtempSync(path.join(require("node:os").tmpdir(), "blog-"));
+  fs.writeFileSync(path.join(folder, "mi-articulo.json"), JSON.stringify({ title: "Mi artículo", description: "Resumen", date: "2027-01-05", html: "<p>Hola</p><script>evil()</script>" }));
+  fs.writeFileSync(path.join(folder, ".gitkeep"), "");
+  const [own] = filePosts(folder);
+  assert.deepEqual([own.slug, own.name, own.postBody, own.publishDate], ["mi-articulo", "Mi artículo", "<p>Hola</p>", "2027-01-05T12:00:00-05:00"]);
+  assert.deepEqual(filePosts(path.join(folder, "no-existe")), []);
   console.log(
     "PASS: draft isolation, publish, restore, conflict protection, ES/EN SSR/metadata/images, input validation, HTML sanitation, complete pagination, atomic import and HubSpot outage independence.",
   );

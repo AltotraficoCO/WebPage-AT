@@ -1,4 +1,5 @@
 import { readBlogArchive, readArchivedPost } from "@/lib/blog-archive";
+import { filePosts } from "@/lib/blog-files";
 import type { HubSpotBlogPost } from "@/types/admin";
 import { readHubSpotConfig } from "@/lib/storage";
 
@@ -40,9 +41,28 @@ export async function testConnection(token: string): Promise<{ ok: boolean; tota
   }
 }
 
+/** HubSpot (o su copia importada) más los artículos de archivo, del más nuevo al más viejo. */
 export async function fetchBlogPosts(
   limit = 10000,
   offset = 0
+): Promise<{ results: HubSpotBlogPost[]; total: number }> {
+  const files = filePosts();
+  if (!files.length) return fetchHubSpotPosts(limit, offset);
+  // Si HubSpot falla, los artículos de archivo se siguen viendo.
+  const hubspot = await fetchHubSpotPosts(offset + limit, 0).catch((error) => {
+    console.error("Blog: no se pudieron leer los artículos de HubSpot", error);
+    return { results: [] as HubSpotBlogPost[], total: 0 };
+  });
+  const own = files.filter((f) => !hubspot.results.some((p) => p.slug === f.slug));
+  const all = [...own.map((p) => ({ ...p, postBody: "" })), ...hubspot.results].sort(
+    (a, b) => Date.parse(b.publishDate) - Date.parse(a.publishDate)
+  );
+  return { results: all.slice(offset, offset + limit), total: hubspot.total + own.length };
+}
+
+async function fetchHubSpotPosts(
+  limit: number,
+  offset: number
 ): Promise<{ results: HubSpotBlogPost[]; total: number }> {
   const archive = await readBlogArchive();
   if (archive) return { results: archive.posts.slice(offset, offset + limit).map(p => ({ ...p, postBody: "" })), total: archive.posts.length };
@@ -73,6 +93,8 @@ export async function fetchBlogPosts(
 export async function fetchBlogPostBySlug(
   slug: string
 ): Promise<HubSpotBlogPost | null> {
+  const file = filePosts().find((p) => p.slug === slug);
+  if (file) return file;
   const archive = await readBlogArchive();
   if (archive) return readArchivedPost(slug);
   // HubSpot slugs include a path prefix (e.g. "blog/my-post") which we strip

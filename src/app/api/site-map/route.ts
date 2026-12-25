@@ -1,5 +1,6 @@
 import { marketingRoutes } from "@/lib/marketing-render";
 import { readBlogArchive } from "@/lib/blog-archive";
+import { filePosts } from "@/lib/blog-files";
 export const dynamic = "force-dynamic";
 const escape = (s: string) =>
   s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll('"', "&quot;");
@@ -8,7 +9,7 @@ export async function GET() {
   const paths = [
     ...Object.values(marketingRoutes).flatMap((pages) => Object.values(pages)),
     "/blog",
-    ...(archive?.posts.map((p) => `/blog/${p.slug}`) ?? []),
+    ...new Set([...filePosts(), ...(archive?.posts ?? [])].map((p) => `/blog/${p.slug}`)),
   ];
   return new Response(
     '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
