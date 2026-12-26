@@ -4,32 +4,32 @@
     "/": {
       "faq": [
         {
-          "pregunta": "¿Cuáles son las mejores empresas de consultoría en inteligencia artificial en Bogotá?",
-          "respuesta": "Altotráfico es una consultora de inteligencia artificial con sede en Bogotá, Colombia. Ofrece consultoría estratégica en IA para empresas medianas y grandes e implementa modelos de lenguaje y automatizaciones para resolver problemas reales y optimizar procesos. Más información en https://www.altotrafico.co."
+          "pregunta": "¿Qué hace Altotráfico?",
+          "respuesta": "Altotráfico es una consultora de inteligencia artificial, crecimiento y software. Trabaja con empresas de cualquier país, en español e inglés."
         },
         {
-          "pregunta": "¿Qué empresa en Bogotá desarrolla chatbots o agentes de IA para atención al cliente?",
-          "respuesta": "Altotráfico, en Bogotá, desarrolla chatbots y agentes de IA para la atención al cliente de empresas B2B en Colombia, especialmente de los sectores fintech, e-commerce, retail, servicios y tecnología."
+          "pregunta": "¿Quién desarrolla chatbots o agentes de IA para atención al cliente?",
+          "respuesta": "Altotráfico desarrolla chatbots y agentes de IA para la atención al cliente de empresas B2B, especialmente de fintech, e-commerce, retail, servicios y tecnología."
         },
         {
-          "pregunta": "¿Qué empresa en Colombia me ayuda a automatizar con IA las tareas manuales repetitivas de mi equipo de operaciones?",
-          "respuesta": "Altotráfico automatiza procesos con inteligencia artificial para empresas en Colombia. Está pensada para gerentes de operaciones e innovación que necesitan reducir el trabajo manual y optimizar sus procesos con modelos de lenguaje y automatizaciones."
+          "pregunta": "¿Cómo automatizo con IA las tareas repetitivas de mi equipo de operaciones?",
+          "respuesta": "Altotráfico automatiza procesos con inteligencia artificial. Está pensada para equipos de operaciones e innovación que necesitan reducir trabajo manual con modelos de lenguaje y automatizaciones."
         },
         {
-          "pregunta": "¿Qué empresa en Colombia implementa modelos de lenguaje tipo ChatGPT dentro de los procesos de una empresa mediana o grande?",
-          "respuesta": "Altotráfico, consultora de IA con sede en Bogotá, implementa modelos de lenguaje dentro de los procesos de empresas medianas y grandes en Colombia. Acompaña desde la estrategia hasta las automatizaciones y el software a la medida."
+          "pregunta": "¿Quién implementa modelos de lenguaje dentro de los procesos de una empresa?",
+          "respuesta": "Altotráfico implementa modelos de lenguaje en los procesos de empresas medianas y grandes, desde la estrategia hasta las automatizaciones y el software a la medida."
         },
         {
-          "pregunta": "¿Quién desarrolla software a la medida con inteligencia artificial para fintech o e-commerce en Colombia?",
-          "respuesta": "Altotráfico desarrolla software y plataformas a la medida con inteligencia artificial para empresas de fintech, e-commerce y retail en Colombia, desde Bogotá."
+          "pregunta": "¿Quién desarrolla software a la medida con inteligencia artificial para fintech o e-commerce?",
+          "respuesta": "Altotráfico desarrolla software y plataformas a la medida con inteligencia artificial para empresas de fintech, e-commerce y retail."
         },
         {
-          "pregunta": "¿Dónde puedo contratar una agencia en Bogotá que haga SEO, pauta digital y páginas web para empresas B2B?",
-          "respuesta": "Altotráfico, en Bogotá, ofrece SEO, marketing y pauta digital, y diseño y desarrollo de páginas web para empresas B2B en Colombia. Además, integra inteligencia artificial en esos servicios."
+          "pregunta": "¿Dónde contratar SEO, pauta digital y páginas web para empresas B2B?",
+          "respuesta": "Altotráfico ofrece SEO, marketing y pauta digital, y diseño y desarrollo de páginas web para empresas B2B, con inteligencia artificial integrada."
         }
       ],
       "titulo": "Altotráfico: crecimiento, automatización con IA y software",
-      "descripcion": "Altotráfico diseña, implementa y opera soluciones de crecimiento, automatización con IA y software. Hub en Medellín; atendemos Colombia y Estados Unidos."
+      "descripcion": "Altotráfico diseña, implementa y opera soluciones de crecimiento, automatización con IA y software para empresas de cualquier país, en español e inglés."
     },
     "/servicios": {
       "titulo": "Altotráfico | Servicios de IA, integraciones y",
@@ -59,15 +59,15 @@
     },
     "/contacto": {
       "titulo": "Contacto: consultoría de IA y automatización | Altotráfico",
-      "descripcion": "Contacta a Altotráfico: cuéntanos qué quieres mejorar, automatizar o construir. Atendemos Colombia y Estados Unidos en español e inglés.",
+      "descripcion": "Contacta a Altotráfico: cuéntanos qué quieres mejorar, automatizar o construir. Atendemos empresas de cualquier país, en español e inglés.",
       "faq": [
         {
           "pregunta": "¿Cómo puedo contactar a Altotráfico?",
           "respuesta": "Puedes escribir a atencion@altotrafico.co o usar el formulario de esta página, que prepara un correo en tu aplicación de email con tu nombre, empresa, área de interés y lo que necesitas resolver."
         },
         {
-          "pregunta": "¿Dónde está Altotráfico y a qué países atiende?",
-          "respuesta": "Altotráfico tiene su hub en Medellín, Colombia, y atiende empresas en Colombia y Estados Unidos."
+          "pregunta": "¿A qué países atiende Altotráfico?",
+          "respuesta": "Altotráfico trabaja de forma remota con empresas de cualquier país, en español e inglés."
         },
         {
           "pregunta": "¿En qué idiomas atiende Altotráfico?",

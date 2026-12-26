@@ -12,7 +12,7 @@ const inter = Inter({
 const SITE_NAME = "Altotráfico";
 const SITE_URL = "https://www.altotrafico.co";
 const SITE_DESCRIPTION =
-  "Growth Operations, automatización con IA y desarrollo de software. Hub en Medellín, Colombia; atención en español e inglés.";
+  "Growth Operations, automatización con IA y desarrollo de software. Trabajamos con empresas en cualquier país, en español e inglés.";
 
 const organizationJsonLd = {
   "@context": "https://schema.org",

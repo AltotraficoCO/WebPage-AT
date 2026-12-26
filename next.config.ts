@@ -35,6 +35,9 @@ const nextConfig: NextConfig = {
   },
   poweredByHeader: false,
   skipTrailingSlashRedirect: true,
+  async redirects() {
+    return [{ source: "/consultoria-inteligencia-artificial-bogota", destination: "/automatizacion-ia/", permanent: true }];
+  },
   async rewrites() {
     const routes = { es: { home: "/", growth: "/growth-operations", ai: "/automatizacion-ia", tech: "/desarrollo-software", contact: "/contacto" }, en: { home: "/en", growth: "/en/growth-operations", ai: "/en/ai-automation", tech: "/en/software-development", contact: "/en/contact" } };
     const pages = Object.entries(routes).flatMap(([locale, entries]) => Object.entries(entries).map(([page, source]) => ({ source, destination: `/api/marketing/${locale}/${page}` })));
