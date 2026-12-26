@@ -28,7 +28,7 @@ export default async function PublicLayout({
         logoHeight={settings.footerLogoHeight}
         legalLinks={footerLinksData.legalLinks}
         contactEmail={settings.contactEmail || "hola@altotrafico.ai"}
-        contactLocation="Hub en Medellín, Colombia"
+        contactLocation="Atención global"
         socialLinks={settings.socialLinks || []}
       />
       <a href="https://wa.me/573045248141" target="_blank" rel="noopener noreferrer" aria-label="Conversar por WhatsApp" className="fixed bottom-5 right-5 z-50 rounded-full bg-primary text-white px-6 py-3 shadow-lg">WhatsApp ↗</a>

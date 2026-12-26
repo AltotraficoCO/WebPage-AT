@@ -441,7 +441,7 @@ El prospecto NO tiene página web — esto es una oportunidad para crear su pres
     ? `- El prospecto no tiene sitio web. En las secciones SEO/SEM/Social, enfócate en la oportunidad de crear presencia digital desde cero con recomendaciones concretas.`
     : "";
 
-  return `Eres un consultor senior de transformación digital e Inteligencia Artificial para empresas en Latinoamérica, trabajando para Altotrafico, una agencia de automatización e IA.
+  return `Eres un consultor senior de transformación digital e Inteligencia Artificial para empresas de cualquier país, trabajando para Altotrafico, una agencia de automatización e IA.
 
 Analiza los siguientes datos de un prospecto y genera un diagnóstico ejecutivo personalizado.
 
