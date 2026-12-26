@@ -9,6 +9,7 @@ export async function GET() {
   const paths = [
     ...Object.values(marketingRoutes).flatMap((pages) => Object.values(pages)),
     "/blog",
+    "/menciones",
     ...new Set([...filePosts(), ...(archive?.posts ?? [])].map((p) => `/blog/${p.slug}`)),
   ];
   return new Response(
